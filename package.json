@@ -1,6 +1,6 @@
 {
 	"name": "@sigrun/ext-tool-search",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"description": "Tool-search extension for sigrun (pi-durable): the `tool_search` tool over deferred MCP tools — thin wrapper over pi-durable's own createToolSearchExtension",
 	"type": "module",
 	"engines": {
@@ -36,8 +36,8 @@
 		"@sigrun/ext-mcp": "file:../sigrun-ext-mcp",
 		"@types/node": "^26.6.4",
 		"tsx": "^4.23.15",
-		"typescript": "^7.0.2",
-		"vitest": "^5.0.3"
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	},
 	"license": "MIT",
 	"repository": {
